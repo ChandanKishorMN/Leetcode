@@ -4,6 +4,7 @@ class Solution {
     for(int i=0;i<nums.length;i++){
         sum += nums[i];
     }
-    return (int)(sum%k);
+    int rem=sum%k;
+    return rem;
     }
 }
